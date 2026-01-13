@@ -1,0 +1,8 @@
+{
+  "name": "BS32 STORE - Premium Fashion",
+  "description": "A high-end e-commerce experience for men and women featuring AI-driven styling advice and premium product curation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
